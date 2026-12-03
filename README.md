@@ -10,6 +10,13 @@
 
 Heliactyl is a high-performance client area for the Pterodactyl Panel. It allows your users to create, edit and delete servers, and also earn coins which can be used to upgrade their servers.
 
+## Demo
+
+![Heliactyl 14 Demo 1](./img/1.webp)
+![Heliactyl 14 Demo 2](./img/2.webp)
+![Heliactyl 14 Demo 3](./img/3.webp)
+![Heliactyl 14 Demo 4](./img/4.webp)
+
 ## Get started
 
 You can get started straight away by following these steps:
@@ -93,32 +100,4 @@ Request Body:
   - coins (number): The number of coins to set
 
 Response:
-  - status (string): "success" or an error message
-```
-
-### /api/v2/setplan
-
-```
-Method: POST
-Request Body:
-  - id (string): The user's ID
-  - package (string, optional): The package name (if not provided, the user's package will be removed)
-
-Response:
-  - status (string): "success" or an error message
-```
-
-### /api/v2/setresources
-
-```
-Method: POST
-Request Body:
-  - id (string): The user's ID
-  - ram (number): The amount of RAM to set
-  - disk (number): The amount of disk space to set
-  - cpu (number): The amount of CPU to set
-  - servers (number): The number of servers to set
-
-Response:
-  - status (string): "success" or an error message
-```
+  - status (string): "
